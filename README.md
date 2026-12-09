@@ -774,6 +774,8 @@ setupCanvas();
 ## OUTPUT
 
 
+<img width="1918" height="946" alt="Screenshot 2026-12-10 005819" src="https://github.com/user-attachments/assets/f1d58509-5137-4b95-8886-9f5f19cbacb8" />
+
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
